@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "safe_areas": "ebu-r95",
+  "rigs": [
+    {
+      "name": "orbit",
+      "type": "orbit",
+      "pivot": [0, 0, 0.56],
+      "radius": 2.0,
+      "height": 0.35,
+      "azimuth_deg": [-25, 25],
+      "aim": [0, 0, 0.56],
+      "frames": [1, 96],
+      "ease": "ease",
+      "lens": {"focal_mm": 70, "sensor": "full-frame", "fit": "AUTO"},
+      "fstop": 4.0
+    }
+  ]
+}

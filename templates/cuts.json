@@ -1,0 +1,7 @@
+{
+  "min_shot_frames": 12,
+  "cuts": [
+    {"name": "wide", "camera": "RIG_reveal_cam", "start": 1, "end": 36},
+    {"name": "detail", "camera": "RIG_hand_cam", "start": 37, "end": 72}
+  ]
+}

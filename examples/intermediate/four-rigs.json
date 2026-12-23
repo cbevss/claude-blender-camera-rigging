@@ -1,0 +1,27 @@
+{
+  "fps": 24,
+  "safe_areas": "ebu-r95",
+  "rigs": [
+    {
+      "name": "orbit", "type": "orbit", "frames": [1, 72], "aim": [0, 0, 0.56],
+      "pivot": [0, 0, 0.56], "radius": 1.8, "height": 0.45, "azimuth_deg": [-35, 35],
+      "lens": {"focal_mm": 65}, "fstop": 4.0
+    },
+    {
+      "name": "dolly", "type": "dolly", "frames": [101, 172], "aim": [0, 0, 0.56],
+      "start": [-0.9, -2.8, 0.75], "end": [-0.25, -1.35, 0.68], "look": "aim",
+      "lens": {"focal_mm": 55}, "fstop": 4.0
+    },
+    {
+      "name": "crane", "type": "crane", "frames": [201, 272], "aim": [0, 0, 0.55],
+      "base": [0.9, -1.0, 0], "pivot_height": 0.9, "arm_length": 1.2,
+      "swing_deg": [5, -25], "elevation_deg": [-15, 55],
+      "lens": {"focal_mm": 45}, "fstop": 5.6
+    },
+    {
+      "name": "path", "type": "path", "frames": [301, 372], "aim": [0, 0, 0.56],
+      "points": [[-1.9, -0.9, 0.55], [-0.8, -1.75, 0.75], [0.5, -1.7, 1.0], [1.4, -0.9, 1.15]],
+      "lens": {"focal_mm": 60}, "fstop": 4.0
+    }
+  ]
+}

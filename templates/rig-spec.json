@@ -1,0 +1,38 @@
+{
+  "fps": 25,
+  "resolution": [1920, 1080],
+  "safe_areas": "ebu-r95",
+  "min_shot_frames": 12,
+  "rigs": [
+    {
+      "name": "hero", "type": "orbit", "frames": [1, 100], "ease": "ease",
+      "pivot": [0, 0, 0.5], "radius": 2.0, "height": 0.4, "azimuth_deg": [-15, 15],
+      "radius_end": 1.8, "height_end": 0.5,
+      "aim": [0, 0, 0.5], "focus": [0, -0.1, 0.5], "fstop": 4.0,
+      "lens": {"focal_mm": 70, "sensor": "full-frame", "fit": "AUTO", "shift_y": 0.0}
+    },
+    {
+      "name": "push", "type": "dolly", "frames": [101, 160], "ease": "ease_out",
+      "start": [-0.4, -3.0, 0.8], "end": [-0.2, -1.8, 0.7], "look": "locked",
+      "aim": [0, 0, 0.5], "lens": {"focal_mm": 55}
+    },
+    {
+      "name": "jib", "type": "crane", "frames": [161, 220],
+      "base": [1.0, -1.0, 0], "pivot_height": 1.0, "arm_length": 1.5,
+      "swing_deg": [10, -10], "elevation_deg": [-12, 35], "arm_length_end": 1.8,
+      "aim": [0, 0, 0.5], "lens": {"focal_mm": 40}
+    },
+    {
+      "name": "sweep", "type": "path", "frames": [221, 300], "look": "aim",
+      "points": [[-2, -1, 0.6], [-0.8, -1.9, 0.8], [0.8, -1.9, 1.0], [2, -1, 1.1]],
+      "cyclic": false, "progress": [0, 1],
+      "aim": [0, 0, 0.5], "focus_to": [0, 1.5, 0.5], "rack_frames": [260, 284], "fstop": 2.0,
+      "lens": {"focal_mm": 65},
+      "shake": {"preset": "tripod-breathe", "seed": 2, "amount": 1.0}
+    }
+  ],
+  "cuts": [
+    {"name": "open", "camera": "jib", "start": 161, "end": 220},
+    {"name": "detail", "camera": "sweep", "start": 221, "end": 300}
+  ]
+}

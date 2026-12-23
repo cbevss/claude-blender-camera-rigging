@@ -1,0 +1,30 @@
+{
+  "fps": 24,
+  "safe_areas": "ebu-r95",
+  "min_shot_frames": 12,
+  "rigs": [
+    {
+      "name": "reveal", "type": "crane", "frames": [1, 18], "aim": [0, 0, 0.55],
+      "base": [0, 0, 0], "pivot_height": 0.6, "arm_length": 2.0,
+      "swing_deg": [-12, -6], "elevation_deg": [14, 6], "ease": "ease_out",
+      "lens": {"focal_mm": 50}, "fstop": 4.0
+    },
+    {
+      "name": "vertigo", "type": "dolly", "frames": [19, 33], "aim": [0, 0, 0.56],
+      "start": [0, -1.15, 0.66], "end": [0, -2.4, 0.66], "dolly_zoom": true, "ease": "ease",
+      "lens": {"focal_mm": 35}, "fstop": 4.0
+    },
+    {
+      "name": "hand", "type": "dolly", "frames": [34, 48], "aim": [0, 0, 0.6],
+      "start": [0.80, -2.05, 0.72], "end": [0.72, -1.86, 0.72], "ease": "linear",
+      "lens": {"focal_mm": 75}, "fstop": 1.4,
+      "focus": [0.9, 2.2, 0.6], "focus_to": [0.03, -0.1, 0.6], "rack_frames": [37, 45],
+      "shake": {"preset": "handheld-calm", "seed": 4, "match_focal_mm": 50}
+    }
+  ],
+  "cuts": [
+    {"name": "reveal", "camera": "reveal", "start": 1, "end": 18},
+    {"name": "vertigo", "camera": "vertigo", "start": 19, "end": 33},
+    {"name": "close", "camera": "hand", "start": 34, "end": 48}
+  ]
+}

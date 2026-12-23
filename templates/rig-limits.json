@@ -1,0 +1,8 @@
+{
+  "max_roll_deg": 0.5,
+  "max_pan_widths_per_s": 0.142857,
+  "frame_margin": 0.05,
+  "min_clearance_m": 0.05,
+  "min_focal_mm": 14,
+  "max_focal_mm": 200
+}
